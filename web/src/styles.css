@@ -1,0 +1,215 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #09111f;
+  color: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #09111f;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.08), transparent 32%),
+    #09111f;
+}
+
+.sidebar {
+  padding: 28px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.content {
+  padding: 28px;
+  display: grid;
+  gap: 20px;
+}
+
+.panel {
+  background: rgba(8, 15, 28, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 20px;
+  backdrop-filter: blur(14px);
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+
+.hero-badge,
+.schedule-row span,
+.primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+}
+
+.cards-grid,
+.module-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.cards-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.module-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 1.8rem;
+  margin: 12px 0 6px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  font-size: 0.78rem;
+}
+
+.muted,
+.section-title span,
+.module-card p,
+small {
+  color: #a6b0c3;
+}
+
+.theme-switcher {
+  display: grid;
+  gap: 10px;
+}
+
+.theme-switcher button,
+input,
+select {
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 12px 14px;
+}
+
+.theme-switcher .active {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.schedule-list,
+.form-grid,
+.simple-list,
+.login-grid,
+.report-actions,
+.audit-filters {
+  display: grid;
+  gap: 12px;
+}
+
+.report-actions {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.audit-filters {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.login-bar {
+  display: grid;
+  gap: 14px;
+}
+
+.error-text {
+  color: #fca5a5;
+}
+
+.success-text {
+  color: #86efac;
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.section-title {
+  margin-bottom: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.theme-default {
+  --accent: #8b5cf6;
+}
+
+.theme-classic {
+  --accent: #c89b3c;
+  background: radial-gradient(circle at top, rgba(200, 155, 60, 0.12), transparent 32%), #15100d;
+}
+
+.theme-custom {
+  --accent: #14b8a6;
+}
+
+@media (max-width: 1100px) {
+  .app-shell,
+  .cards-grid,
+  .module-grid,
+  .two-columns,
+  .report-actions,
+  .audit-filters {
+    grid-template-columns: 1fr;
+  }
+}

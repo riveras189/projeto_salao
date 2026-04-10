@@ -1,0 +1,8 @@
+backend/public/exports/
+mobile/.expo/
+mobile/node_modules/
+web/dist/
+web/node_modules/
+*.log
+Thumbs.db
+.DS_Store

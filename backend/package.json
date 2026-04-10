@@ -1,0 +1,9 @@
+{
+  "name": "salaoflow-backend-tests",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "C:\\xampp\\php\\php.exe tests\\run.php",
+    "test:integration": "C:\\xampp\\php\\php.exe tests\\integration.php"
+  }
+}
